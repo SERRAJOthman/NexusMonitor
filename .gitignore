@@ -1,0 +1,12 @@
+# Build Artifacts
+*.exe
+*.o
+*.obj
+
+# Generated Source
+src/app_binary.h
+src/app_icon.ico
+
+# OS Files
+Thumbs.db
+Desktop.ini
